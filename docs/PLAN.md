@@ -4,6 +4,10 @@
 
 Places disponibles **pass spectacles** et **stages** (CSV Google → `remaining-seats.json`, affichage tarifs + cartes ateliers) livré — [places-stages-ateliers.md](slices/places-stages-ateliers.md). Optionnel : alimentation automatique des totaux HelloAsso dans le Sheet — [helloasso-jauge-sync.md](slices/helloasso-jauge-sync.md).
 
+## Livraison 2027
+
+Découpage des trois stories validé : [Festi’Bask Impro Tiki 2027](plans/festibask-tiki-2027-stories.md). Story 1 terminée et validée en recette : [archive 2026](stories/2027-01-archive-2026.md). Story 2 à réaliser. Story 3 reste à réaliser. Aucune publication engagée.
+
 ## Slices
 
 | Slice | Goal | Status |
@@ -41,4 +45,4 @@ See [Slices (detail)](#slices-detail) below for full behaviour.
 - [ ] (Ongoing) Content and date updates as festival approaches (e.g. 2026-05-15 to 2026-05-17).
 - [ ] **Images PageSpeed + cache long** : déplacer les images optimisées vers `assets/img/long/` et mettre à jour les références (HTML, JS, doc Cloudflare). Détail : [docs/slices/images-pagespeed-long-cache.md](slices/images-pagespeed-long-cache.md).
 
-No other active delivery tasks at this time. Use this file to track new slices or tasks when they are defined.
+Les travaux 2027 sont suivis dans la section Livraison 2027 ci-dessus.

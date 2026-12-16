@@ -4,6 +4,10 @@
 
 Static marketing site for **Festibask'Impro**, the improvisation theatre festival in Anglet. Informs visitors about the event (dates, venue, programme, stages, pricing), lineup (Équipe de France, matchs, long-form shows), newsletter signup, and practical/legal info. Primary audience: French-speaking visitors.
 
+## Archive de l’édition 2026
+
+Le site historique est consultable sous `/2026/`, identifié comme archive. Ses contenus de consultation restent accessibles ; achats, inscriptions, listes d’attente et jauges de disponibilité ne sont pas actifs. `/video/` conserve la vidéo de 2026 et renvoie vers le programme et les stages archivés. `/malix/` conserve son adresse et ses règles d’accès existantes.
+
 ## Scope
 
 - **In scope:** Single-page layout with hero (logo, dates, countdown, teaser video, bandes doodles décoratives, liens hero-tags); section “À l’affiche” (spectacles by day: format long + match); témoignages carousel (from JSON, between spectacles and stages); programme (three days, fullscreen mode); stages/ateliers (flip cards, registration/waitlist); tarifs (flip cards); FAQ; à propos; sponsors; waitlist modal (Brevo/Sibforms). Modal « Tenez-moi au courant » (newsletter) retiré ; voir docs/ISSUES.md pour remise éventuelle. legal/contact/footer. Page dédiée **/video/** (watch page) pour la vidéo teaser, afin que Google puisse l'indexer pour les résultats vidéo ; lien « Voir la vidéo teaser » dans le footer.

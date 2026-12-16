@@ -57,3 +57,7 @@ Vocabulary and concepts for the Festibask'Impro festival site: event, spectacles
 - [ASSUMPTION] “La Malice” is the organizing entity name used consistently (Schema.org, hero “présente”).
 - [UNCERTAIN] Whether “team” (lineup) and “EDF players” are the same set; EDF players are a fixed list in script.js; no generic “team member” JSON.
 - [UNCERTAIN] Lifecycle of testimonial content (who edits, how often); only JSON structure and docs/temoignages-carousel.md define it.
+
+## Archive d’édition
+
+Une archive conserve les contenus d’une édition passée et identifie explicitement son année ; elle ne constitue pas une offre de billetterie ou d’inscription active. L’édition 2026 est accessible sous `/2026/`.

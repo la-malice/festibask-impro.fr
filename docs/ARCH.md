@@ -132,3 +132,7 @@ Composant **BFF** séparé du proxy d’ingestion PostHog. **Contrat slice 1** ;
 - [ASSUMPTION] Production is served from `dist/` (or equivalent) after GitHub Actions build.
 - [UNCERTAIN] Whether sw.js is registered in production; registration not found in index.html snippet.
 - [UNCERTAIN] CNAME, apple-touch-icon.png, brevo-frame.html: referenced in copy-to-dist; presence in repo may vary (copy skips missing entries).
+
+## Archive 2026
+
+Le dossier source `2026/` est copié dans `dist/2026/`. Son HTML et ses versions figées de CSS, JavaScript et données éditoriales sont indépendants du contenu courant de l’accueil ; les médias restent servis depuis `/assets/` et `/festival-2026/`. Les styles archivés utilisent des chemins absolus pour ces ressources. Le CSS de l’archive est conservé tel quel, hors PurgeCSS de l’accueil ; les données de places et formulaires ne sont pas chargés par son script. Les URL de ses assets propres sont versionnées lors de modifications ultérieures. `/video/` et `/malix/` restent à leurs URL existantes.

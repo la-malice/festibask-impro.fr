@@ -10,6 +10,7 @@ const dist = path.join(root, 'dist');
 
 const toCopy = [
   'index.html',
+  '2026',
   'CNAME',
   'favicon.svg',
   'favicon.ico',
