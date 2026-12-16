@@ -8,6 +8,10 @@ Static marketing site for **Festibask'Impro**, the improvisation theatre festiva
 
 L’accueil annonce le retour du Festibask’Impro en version Tiki les 1er et 2 mai 2027 à Bidart. Il reste minimal, sans programme, billetterie ni autre information non confirmée. Un lien en pied de page mène à l’archive 2026.
 
+## Référencement des éditions
+
+L’accueil 2027 et l’archive 2026 ont chacun un titre, une description et une URL canonique distincts, et sont listés dans le sitemap avec `/video/` et `/malix/`. Les métadonnées de partage distinguent les éditions. Les informations inconnues et les offres passées ne sont pas annoncées comme actives.
+
 ## Archive de l’édition 2026
 
 Le site historique est consultable sous `/2026/`, identifié comme archive. Ses contenus de consultation restent accessibles ; achats, inscriptions, listes d’attente et jauges de disponibilité ne sont pas actifs. `/video/` conserve la vidéo de 2026 et renvoie vers le programme et les stages archivés. `/malix/` conserve son adresse et ses règles d’accès existantes.

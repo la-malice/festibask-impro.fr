@@ -6,7 +6,7 @@ Places disponibles **pass spectacles** et **stages** (CSV Google → `remaining-
 
 ## Livraison 2027
 
-Découpage des trois stories validé : [Festi’Bask Impro Tiki 2027](plans/festibask-tiki-2027-stories.md). Story 1 terminée, validée en recette et intégrée localement : [archive 2026](stories/2027-01-archive-2026.md). Story 2 terminée et validée en recette : [teaser 2027](stories/2027-02-teaser-tiki.md). Story 3 reste à réaliser. Aucune publication engagée.
+Découpage des trois stories validé : [Festi’Bask Impro Tiki 2027](plans/festibask-tiki-2027-stories.md). Story 1 terminée, validée en recette et intégrée localement : [archive 2026](stories/2027-01-archive-2026.md). Story 2 terminée, validée en recette et intégrée localement : [teaser 2027](stories/2027-02-teaser-tiki.md). Story 3 terminée et validée : [référencement et publication](stories/2027-03-seo-publication.md). Aucune publication engagée.
 
 ## Slices
 
