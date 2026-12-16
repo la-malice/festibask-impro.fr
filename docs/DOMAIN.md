@@ -61,3 +61,7 @@ Vocabulary and concepts for the Festibask'Impro festival site: event, spectacles
 ## Archive d’édition
 
 Une archive conserve les contenus d’une édition passée et identifie explicitement son année ; elle ne constitue pas une offre de billetterie ou d’inscription active. L’édition 2026 est accessible sous `/2026/`.
+
+## Édition 2027
+
+Le Festibask’Impro revient en version Tiki les 1er et 2 mai 2027 à Bidart. Le programme et la billetterie ne sont pas annoncés à ce stade.

@@ -136,3 +136,7 @@ Composant **BFF** séparé du proxy d’ingestion PostHog. **Contrat slice 1** ;
 ## Archive 2026
 
 Le dossier source `2026/` est copié dans `dist/2026/`. Son HTML et ses versions figées de CSS, JavaScript et données éditoriales sont indépendants du contenu courant de l’accueil ; les médias restent servis depuis `/assets/` et `/festival-2026/`. Les styles archivés utilisent des chemins absolus pour ces ressources. Le CSS de l’archive est conservé tel quel, hors PurgeCSS de l’accueil ; les données de places et formulaires ne sont pas chargés par son script. Les URL de ses assets propres sont versionnées lors de modifications ultérieures. `/video/` et `/malix/` restent à leurs URL existantes.
+
+## Accueil teaser 2027
+
+`index.html` est une page statique autonome utilisant `assets/css/teaser-2027.css` et les médias existants. Le build copie cette feuille dans `dist/assets/` sans la passer dans le traitement du CSS historique ; l’archive conserve ses propres ressources.

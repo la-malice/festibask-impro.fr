@@ -1,0 +1,21 @@
+:root { color-scheme: dark; --navy:#21254e; --cyan:#01b3e4; --coral:#e95842; --white:#fff; }
+* { box-sizing:border-box; }
+html { min-height:100%; }
+body { margin:0; color:var(--white); font-family:system-ui,sans-serif; background:var(--navy) url('/assets/img/long/image-fond-01_1920px.avif') center / cover fixed; }
+.teaser { min-height:calc(100svh - 160px); display:grid; place-items:center; padding:clamp(2rem,6vw,5rem) 1.25rem 2.5rem; text-align:center; }
+.teaser__inner { width:min(100%, 780px); }
+.teaser__presenter { margin:0 0 1.2rem; color:var(--cyan); font-family:'Hubot Sans',system-ui,sans-serif; font-size:.8rem; font-weight:800; letter-spacing:.25em; text-transform:uppercase; }
+.teaser__logo { display:block; width:min(100%, 440px); height:auto; margin:0 auto 1rem; }
+.teaser__title { margin:0; font-family:'Hubot Sans',system-ui,sans-serif; font-size:clamp(1.7rem,5vw,3rem); font-weight:800; line-height:1.15; }
+.teaser__title span { display:block; }
+.teaser__title strong { color:var(--coral); font-size:1.38em; }
+.teaser__dates { margin:1.35rem 0 .45rem; color:var(--cyan); font-family:'Hubot Sans',system-ui,sans-serif; font-size:clamp(2rem,7vw,4rem); line-height:1; font-weight:800; }
+.teaser__dates sup { font-size:.42em; }
+.teaser__place { margin:.65rem 0 0; font-family:'Hubot Sans',system-ui,sans-serif; font-size:clamp(1.2rem,3vw,1.65rem); font-weight:700; letter-spacing:.12em; text-transform:uppercase; }
+.teaser__note { font-size:clamp(1rem,2.4vw,1.2rem); margin:1.3rem 0 0; }
+.footer { padding:1.7rem 1rem 2rem; text-align:center; background:rgba(15,18,48,.65); }
+.footer p { margin:0 0 .7rem; }
+.footer__archive { display:inline-block; padding:.7rem 1.2rem; color:var(--navy); background:var(--cyan); border-radius:999px; font-family:'Hubot Sans',system-ui,sans-serif; font-weight:800; text-decoration:none; }
+.footer__archive:hover { background:white; }
+.footer__archive:focus-visible { outline:3px solid white; outline-offset:4px; }
+.footer .footer__credit { margin:1.5rem 0 0; font-size:.8rem; opacity:.75; }

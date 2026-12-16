@@ -4,7 +4,7 @@ Statut : découpage et recommandation d’archive validés par Patrice le 17 dé
 
 ## Objectif
 
-Annoncer le retour du festival en version Tiki les 1er et 2 mai 2027 avec une page d’accueil minimale, dans la direction artistique actuelle, et conserver le site de l’édition 2026 consultable à `/2026/`, accessible depuis le pied de page. Ne pas inventer de lieu, programme, artistes, tarifs ou billetterie.
+Annoncer le retour du festival en version Tiki les 1er et 2 mai 2027 à Bidart avec une page d’accueil minimale, dans la direction artistique actuelle, et conserver le site de l’édition 2026 consultable à `/2026/`, accessible depuis le pied de page. Ne pas inventer de salle, programme, artistes, tarifs ou billetterie.
 
 ## Story 1 — Conserver l’édition 2026 à une adresse dédiée
 
@@ -50,12 +50,12 @@ Critères d’acceptation :
 
 - **Archive :** décision validée : conserver l’apparence et les contenus 2026, signaler clairement l’archive et désactiver les actions d’achat ou d’inscription périmées après inventaire.
 - **Autres pages :** conserver `/video/` et `/malix/` à leurs adresses existantes ; les constats et précautions sont détaillés dans la story 1. Le maintien de Malix ne présume pas sa reconduction en 2027.
-- **Texte :** formulation exacte de l’annonce et éventuelle explication de « Tiki » à valider ; aucun lieu n’est connu à ce stade.
+- **Texte :** formulation exacte de l’annonce et éventuelle explication de « Tiki » à valider ; la commune de Bidart est confirmée, mais aucun lieu précis n’est connu à ce stade.
 - **Publication :** décider du moment de bascule après recette ; la préparation des stories n’autorise pas à elle seule une mise en production.
 
 ## Hors périmètre à ce stade
 
-Programme, lieu, artistes, billetterie 2027, formulaire d’inscription, nouvelle identité graphique et développement du site complet 2027. Leur cadrage viendra lorsque les informations seront connues.
+Programme, lieu précis, artistes, billetterie 2027, formulaire d’inscription, nouvelle identité graphique et développement du site complet 2027. Leur cadrage viendra lorsque les informations seront connues.
 
 ## Documentation à actualiser pendant la réalisation
 
